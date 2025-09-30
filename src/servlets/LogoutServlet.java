@@ -19,6 +19,9 @@ public class LogoutServlet extends HttpServlet {
 		session.invalidate();
 		out.print("You are successfully logged out!");
 		out.close();
+		
+		
+		System.out.println("hi iam prashanth reddy from the warangal location  ");
 	}
 
 }
